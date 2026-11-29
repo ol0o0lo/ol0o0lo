@@ -103,50 +103,50 @@ Sunday                   586 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    20 hrs 12 mins      ████████░░░░░░░░░░░░░░░░░   31.68 % 
-Fork                     12 hrs 54 mins      █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
-Vue                      8 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
-Python                   5 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
-JavaScript               4 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+Other                    18 hrs 20 mins      ██████░░░░░░░░░░░░░░░░░░░   24.98 % 
+Fork                     12 hrs 54 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
+Python                   11 hrs 16 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
+Vue                      10 hrs 10 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+JavaScript               6 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
 
 🔥 Editors: 
-Codex Vscode             26 hrs 41 mins      ██████████░░░░░░░░░░░░░░░   41.84 % 
-Chrome                   19 hrs 36 mins      ████████░░░░░░░░░░░░░░░░░   30.74 % 
-WeCom                    7 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
-Sourcetree               4 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
-PyCharm                  4 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+Codex Vscode             36 hrs 43 mins      █████████████░░░░░░░░░░░░   50.02 % 
+Chrome                   20 hrs 13 mins      ███████░░░░░░░░░░░░░░░░░░   27.55 % 
+WeCom                    7 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
+PyCharm                  4 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+Sourcetree               3 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
 
 🐱‍💻 Projects: 
-magpie                   15 hrs 15 mins      ██████░░░░░░░░░░░░░░░░░░░   23.93 % 
-linkcloud-space          12 hrs 44 mins      █████░░░░░░░░░░░░░░░░░░░░   19.97 % 
-cw-publish               9 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
-CLIProxyAPI              6 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-personal-access-tokens   4 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
+linkcloud-space          27 hrs 4 mins       █████████░░░░░░░░░░░░░░░░   36.88 % 
+magpie                   16 hrs 33 mins      ██████░░░░░░░░░░░░░░░░░░░   22.56 % 
+cw-publish               8 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
+personal-access-tokens   4 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
+codex-provider-sync      3 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
 
 💻 Operating System: 
-Mac                      63 hrs 47 mins      █████████████████████████   100.00 % 
+Mac                      73 hrs 24 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 hrs 11 mins (52.02%)
+⏱ AI Coding Time: 44 hrs 2 mins (60.01%)
 
-✍️ 7,546 lines written by AI, 900 lines written by hand (89.34% AI-written)
+✍️ 22,481 lines written by AI, 901 lines written by hand (96.15% AI-written)
 
-🔤 34,280,424 Input Tokens, 4,605,265 Output Tokens
+🔤 49,756,555 Input Tokens, 7,069,279 Output Tokens
 
-💵 $715.43 Estimated AI Cost This Week
+💵 $866.33 Estimated AI Cost This Week
 
-🧠 143 AI Sessions, 592 AI Prompts
+🧠 182 AI Sessions, 713 AI Prompts
 
-GPT                      8,869 lines         █████████████████████████   100.00 % 
+GPT                      25,029 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 89.34% of written lines came from AI
-📄 Detailed Prompter — average 1,444 characters per prompt
+🤖 AI-Driven — 96.15% of written lines came from AI
+📚 Verbose Prompter — average 2,005 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 9.9% of changed lines were hand-edited
+🚀 High AI Trust — 3.78% of changed lines were hand-edited
 ```
 
 
