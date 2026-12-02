@@ -66,9 +66,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 233.0 kB Used in GitHub's Storage 
+> 📦 233.2 kB Used in GitHub's Storage 
  > 
-> 🏆 946 Contributions in the Year 2026
+> 🏆 957 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -79,21 +79,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                286 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
-🌆 Daytime                981 commits         █████████░░░░░░░░░░░░░░░░   36.66 % 
-🌃 Evening                907 commits         ████████░░░░░░░░░░░░░░░░░   33.89 % 
-🌙 Night                  502 commits         █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
+🌞 Morning                286 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
+🌆 Daytime                987 commits         █████████░░░░░░░░░░░░░░░░   36.73 % 
+🌃 Evening                907 commits         ████████░░░░░░░░░░░░░░░░░   33.76 % 
+🌙 Night                  507 commits         █████░░░░░░░░░░░░░░░░░░░░   18.87 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   324 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
-Tuesday                  353 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
-Wednesday                186 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
-Thursday                 311 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Friday                   279 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
-Saturday                 623 commits         ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
-Sunday                   600 commits         ██████░░░░░░░░░░░░░░░░░░░   22.42 % 
+Monday                   324 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
+Tuesday                  353 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
+Wednesday                197 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.33 % 
+Thursday                 311 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
+Friday                   279 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
+Saturday                 623 commits         ██████░░░░░░░░░░░░░░░░░░░   23.19 % 
+Sunday                   600 commits         ██████░░░░░░░░░░░░░░░░░░░   22.33 % 
 ```
 
 
@@ -103,50 +103,50 @@ Sunday                   600 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    17 hrs 38 mins      ██████░░░░░░░░░░░░░░░░░░░   23.86 % 
-Vue                      13 hrs 2 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
-Python                   11 hrs 29 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-Fork                     10 hrs 4 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-JavaScript               7 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
+Other                    15 hrs 16 mins      ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
+Vue                      11 hrs 43 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
+Fork                     10 hrs 1 min        ████░░░░░░░░░░░░░░░░░░░░░   14.60 % 
+Python                   9 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+JavaScript               6 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
 
 🔥 Editors: 
-Codex Vscode             38 hrs 54 mins      █████████████░░░░░░░░░░░░   52.61 % 
-Chrome                   19 hrs 25 mins      ███████░░░░░░░░░░░░░░░░░░   26.28 % 
-WeCom                    6 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.21 % 
-PyCharm                  4 hrs 2 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
-Sourcetree               3 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Codex Vscode             37 hrs 45 mins      ██████████████░░░░░░░░░░░   55.02 % 
+Chrome                   17 hrs 33 mins      ██████░░░░░░░░░░░░░░░░░░░   25.58 % 
+WeCom                    5 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+PyCharm                  3 hrs 31 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
+Sourcetree               2 hrs 34 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
 
 🐱‍💻 Projects: 
-linkcloud-space          35 hrs 52 mins      ████████████░░░░░░░░░░░░░   48.52 % 
-magpie                   16 hrs 33 mins      ██████░░░░░░░░░░░░░░░░░░░   22.40 % 
-cw-publish               8 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-personal-access-tokens   4 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
-huashu-design            2 hrs 40 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+linkcloud-space          39 hrs 10 mins      ██████████████░░░░░░░░░░░   57.06 % 
+magpie                   16 hrs 33 mins      ██████░░░░░░░░░░░░░░░░░░░   24.13 % 
+cw-publish               7 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
+huashu-design            1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
+magpie-releases          1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.26 % 
 
 💻 Operating System: 
-Mac                      73 hrs 56 mins      █████████████████████████   100.00 % 
+Mac                      68 hrs 38 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 46 hrs 38 mins (63.09%)
+⏱ AI Coding Time: 44 hrs 47 mins (65.25%)
 
-✍️ 24,029 lines written by AI, 904 lines written by hand (96.37% AI-written)
+✍️ 23,772 lines written by AI, 873 lines written by hand (96.46% AI-written)
 
-🔤 52,126,846 Input Tokens, 7,377,044 Output Tokens
+🔤 51,527,017 Input Tokens, 7,167,979 Output Tokens
 
-💵 $889.97 Estimated AI Cost This Week
+💵 $898.60 Estimated AI Cost This Week
 
-🧠 190 AI Sessions, 747 AI Prompts
+🧠 178 AI Sessions, 692 AI Prompts
 
-GPT                      26,618 lines        █████████████████████████   100.00 % 
+GPT                      26,247 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.37% of written lines came from AI
-📚 Verbose Prompter — average 2,036 characters per prompt
+🤖 AI-Driven — 96.46% of written lines came from AI
+📚 Verbose Prompter — average 2,139 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 4.67% of changed lines were hand-edited
+🚀 High AI Trust — 4.57% of changed lines were hand-edited
 ```
 
 
