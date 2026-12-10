@@ -66,7 +66,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 234.9 kB Used in GitHub's Storage 
+> 📦 234.3 kB Used in GitHub's Storage 
  > 
 > 🏆 975 Contributions in the Year 2026
  > 
@@ -103,51 +103,51 @@ Sunday                   605 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   22 hrs 17 mins      █████████░░░░░░░░░░░░░░░░   34.01 % 
-Vue                      12 hrs 22 mins      █████░░░░░░░░░░░░░░░░░░░░   18.87 % 
-Other                    11 hrs 54 mins      █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
-Fork                     4 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
-JavaScript               3 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
+Python                   23 hrs 10 mins      █████████░░░░░░░░░░░░░░░░   34.67 % 
+Vue                      13 hrs 29 mins      █████░░░░░░░░░░░░░░░░░░░░   20.19 % 
+Other                    9 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
+JavaScript               5 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+Fork                     4 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
 
 🔥 Editors: 
-Codex Vscode             34 hrs 59 mins      █████████████░░░░░░░░░░░░   53.59 % 
-Chrome                   18 hrs 21 mins      ███████░░░░░░░░░░░░░░░░░░   28.11 % 
-PyCharm                  5 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
-WeCom                    4 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
-Sourcetree               2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
+Codex Vscode             38 hrs 56 mins      ███████████████░░░░░░░░░░   58.50 % 
+Chrome                   17 hrs 2 mins       ██████░░░░░░░░░░░░░░░░░░░   25.60 % 
+PyCharm                  4 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+WeCom                    3 hrs 38 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
+Sourcetree               1 hr 24 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 🐱‍💻 Projects: 
-cw-publish               11 hrs 39 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.85 % 
-linkcloud-space          10 hrs 50 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
-magpie                   8 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-antigravity-proxy-helper-8 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-bk-sops location from his7 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+bk-sops location from his15 hrs 5 mins       ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
+cw-publish               13 hrs 2 mins       █████░░░░░░░░░░░░░░░░░░░░   19.60 % 
+linkcloud-space          10 hrs 11 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
+antigravity-proxy-helper-8 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+codex-provider-sync locat4 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
 
 💻 Operating System: 
-Mac                      65 hrs 17 mins      █████████████████████████   100.00 % 
+Mac                      66 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 43 hrs 56 mins (67.3%)
+⏱ AI Coding Time: 48 hrs 8 mins (72.31%)
 
-✍️ 18,536 lines written by AI, 213 lines written by hand (98.86% AI-written)
+✍️ 26,795 lines written by AI, 209 lines written by hand (99.23% AI-written)
 
-🔤 43,979,044 Input Tokens, 6,432,849 Output Tokens
+🔤 47,497,304 Input Tokens, 7,511,511 Output Tokens
 
-💵 $515.41 Estimated AI Cost This Week
+💵 $555.04 Estimated AI Cost This Week
 
-🧠 243 AI Sessions, 984 AI Prompts
+🧠 258 AI Sessions, 1059 AI Prompts
 
-GPT                      20,597 lines        █████████████████████████   100.00 % 
+GPT                      28,817 lines        █████████████████████████   100.00 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.86% of written lines came from AI
-📚 Verbose Prompter — average 1,581 characters per prompt
+🤖 AI-Driven — 99.23% of written lines came from AI
+📚 Verbose Prompter — average 1,560 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 2.25% of changed lines were hand-edited
+🚀 High AI Trust — 1.59% of changed lines were hand-edited
 ```
 
 
