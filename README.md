@@ -66,9 +66,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 238.3 kB Used in GitHub's Storage 
+> 📦 238.9 kB Used in GitHub's Storage 
  > 
-> 🏆 1,148 Contributions in the Year 2026
+> 🏆 1,151 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -79,21 +79,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                397 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
-🌆 Daytime                1254 commits        █████████░░░░░░░░░░░░░░░░   37.42 % 
-🌃 Evening                995 commits         ███████░░░░░░░░░░░░░░░░░░   29.69 % 
-🌙 Night                  705 commits         █████░░░░░░░░░░░░░░░░░░░░   21.04 % 
+🌞 Morning                397 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+🌆 Daytime                1254 commits        █████████░░░░░░░░░░░░░░░░   37.39 % 
+🌃 Evening                998 commits         ███████░░░░░░░░░░░░░░░░░░   29.76 % 
+🌙 Night                  705 commits         █████░░░░░░░░░░░░░░░░░░░░   21.02 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   410 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
-Tuesday                  409 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
-Wednesday                204 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
-Thursday                 352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.50 % 
+Monday                   410 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+Tuesday                  409 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Wednesday                204 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+Thursday                 355 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
 Friday                   288 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
-Saturday                 651 commits         █████░░░░░░░░░░░░░░░░░░░░   19.43 % 
-Sunday                   1037 commits        ████████░░░░░░░░░░░░░░░░░   30.95 % 
+Saturday                 651 commits         █████░░░░░░░░░░░░░░░░░░░░   19.41 % 
+Sunday                   1037 commits        ████████░░░░░░░░░░░░░░░░░   30.92 % 
 ```
 
 
@@ -103,52 +103,52 @@ Sunday                   1037 commits        ████████░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   19 hrs 18 mins      ██████░░░░░░░░░░░░░░░░░░░   25.27 % 
-Vue                      9 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
-JavaScript               9 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-TypeScript               8 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Other                    8 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
+Python                   18 hrs 29 mins      ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
+JavaScript               10 hrs 24 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
+Other                    10 hrs 11 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
+TypeScript               8 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+Vue                      7 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
 
 🔥 Editors: 
-Codex Vscode             45 hrs 3 mins       ███████████████░░░░░░░░░░   58.98 % 
-Chrome                   17 hrs 37 mins      ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-Antigravity Desktop      3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
-WeCom                    3 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
-PyCharm                  2 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
+Codex Vscode             41 hrs 59 mins      ██████████████░░░░░░░░░░░   55.13 % 
+Chrome                   18 hrs 20 mins      ██████░░░░░░░░░░░░░░░░░░░   24.08 % 
+WeCom                    4 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
+Antigravity Desktop      3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+PyCharm                  2 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
 
 🐱‍💻 Projects: 
-linkcloud-space          19 hrs 42 mins      ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
-BaseArk-CDN              10 hrs 58 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
-hermes-pixel-office      6 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
-obsidian-prism           6 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
-cw-publish               5 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
+linkcloud-space          15 hrs 58 mins      █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
+BaseArk-CDN              12 hrs 6 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
+hermes-pixel-office      6 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+obsidian-prism           6 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
+pi                       5 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.29 % 
 
 💻 Operating System: 
-Mac                      76 hrs 23 mins      █████████████████████████   100.00 % 
+Mac                      76 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 hrs 10 mins (77.47%)
+⏱ AI Coding Time: 56 hrs 25 mins (74.07%)
 
-✍️ 74,873 lines written by AI, 212 lines written by hand (99.72% AI-written)
+✍️ 99,297 lines written by AI, 237 lines written by hand (99.76% AI-written)
 
-🔤 61,175,046 Input Tokens, 8,760,369 Output Tokens
+🔤 66,397,909 Input Tokens, 9,460,763 Output Tokens
 
-💵 $1176.80 Estimated AI Cost This Week
+💵 $1561.72 Estimated AI Cost This Week
 
-🧠 299 AI Sessions, 970 AI Prompts
+🧠 327 AI Sessions, 923 AI Prompts
 
-GPT                      80,493 lines        █████████████████████████   99.90 % 
-Codex-Vscode             81 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+GPT                      105,206 lines       █████████████████████████   99.92 % 
+Codex-Vscode             81 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.72% of written lines came from AI
-📚 Verbose Prompter — average 2,340 characters per prompt
+🤖 AI-Driven — 99.76% of written lines came from AI
+📚 Verbose Prompter — average 2,170 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.29% of changed lines were hand-edited
+🚀 High AI Trust — 0.25% of changed lines were hand-edited
 ```
 
 
