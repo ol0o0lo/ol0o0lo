@@ -103,50 +103,50 @@ Sunday                   1037 commits        ████████░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   18 hrs 29 mins      ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
-JavaScript               10 hrs 24 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
-Other                    10 hrs 11 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
-TypeScript               8 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
-Vue                      7 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+Python                   20 hrs 4 mins       ███████░░░░░░░░░░░░░░░░░░   26.90 % 
+Other                    10 hrs 21 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
+JavaScript               9 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+TypeScript               8 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
+Vue                      4 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
 
 🔥 Editors: 
-Codex Vscode             41 hrs 59 mins      ██████████████░░░░░░░░░░░   55.13 % 
-Chrome                   18 hrs 20 mins      ██████░░░░░░░░░░░░░░░░░░░   24.08 % 
-WeCom                    4 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
-Antigravity Desktop      3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
-PyCharm                  2 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+Codex Vscode             41 hrs 11 mins      ██████████████░░░░░░░░░░░   55.21 % 
+Chrome                   16 hrs 31 mins      ██████░░░░░░░░░░░░░░░░░░░   22.15 % 
+WeCom                    4 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
+Antigravity Desktop      3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
+Sourcetree               2 hrs 34 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
 
 🐱‍💻 Projects: 
-linkcloud-space          15 hrs 58 mins      █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
-BaseArk-CDN              12 hrs 6 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
-hermes-pixel-office      6 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
-obsidian-prism           6 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
-pi                       5 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.29 % 
+BaseArk-CDN              14 hrs 55 mins      █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+linkcloud-space          9 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
+cw-publish               7 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
+hermes-pixel-office      6 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
+pi                       6 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
 
 💻 Operating System: 
-Mac                      76 hrs 10 mins      █████████████████████████   100.00 % 
+Mac                      74 hrs 36 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 56 hrs 25 mins (74.07%)
+⏱ AI Coding Time: 55 hrs 27 mins (74.33%)
 
-✍️ 99,297 lines written by AI, 237 lines written by hand (99.76% AI-written)
+✍️ 103,638 lines written by AI, 253 lines written by hand (99.76% AI-written)
 
-🔤 66,397,909 Input Tokens, 9,460,763 Output Tokens
+🔤 68,813,048 Input Tokens, 9,730,274 Output Tokens
 
-💵 $1561.72 Estimated AI Cost This Week
+💵 $1770.90 Estimated AI Cost This Week
 
-🧠 327 AI Sessions, 923 AI Prompts
+🧠 323 AI Sessions, 905 AI Prompts
 
-GPT                      105,206 lines       █████████████████████████   99.92 % 
-Codex-Vscode             81 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+GPT                      111,263 lines       █████████████████████████   99.93 % 
+Codex-Vscode             81 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.76% of written lines came from AI
-📚 Verbose Prompter — average 2,170 characters per prompt
+📚 Verbose Prompter — average 2,168 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.25% of changed lines were hand-edited
 ```
