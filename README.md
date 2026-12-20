@@ -103,52 +103,53 @@ Sunday                   1050 commits        ████████░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   16 hrs 55 mins      ██████░░░░░░░░░░░░░░░░░░░   24.24 % 
-Other                    10 hrs 8 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
-TypeScript               9 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-JavaScript               9 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
-Fork                     4 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
+Python                   15 hrs 51 mins      ██████░░░░░░░░░░░░░░░░░░░   23.80 % 
+Other                    9 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
+TypeScript               8 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
+JavaScript               7 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Fork                     6 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
 
 🔥 Editors: 
-Codex Vscode             37 hrs 37 mins      █████████████░░░░░░░░░░░░   53.91 % 
-Chrome                   18 hrs 3 mins       ██████░░░░░░░░░░░░░░░░░░░   25.87 % 
-WeCom                    4 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
-Sourcetree               2 hrs 34 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
-PyCharm                  2 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
+Codex Vscode             34 hrs 13 mins      █████████████░░░░░░░░░░░░   51.36 % 
+Chrome                   19 hrs 17 mins      ███████░░░░░░░░░░░░░░░░░░   28.94 % 
+WeCom                    4 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
+Sourcetree               2 hrs 34 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
+PyCharm                  2 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
 
 🐱‍💻 Projects: 
-BaseArk-CDN              21 hrs 34 mins      ████████░░░░░░░░░░░░░░░░░   30.91 % 
-linkcloud-space          11 hrs 11 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-cw-publish               8 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
-pi                       6 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.66 % 
-how-pi-agent-works       5 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
+BaseArk-CDN              23 hrs 12 mins      █████████░░░░░░░░░░░░░░░░   34.81 % 
+cw-publish               8 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
+linkcloud-space          7 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
+pi                       6 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+how-pi-agent-works       5 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
 
 💻 Operating System: 
-Mac                      69 hrs 47 mins      █████████████████████████   100.00 % 
+Mac                      66 hrs 39 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 48 hrs 10 mins (69.01%)
+⏱ AI Coding Time: 43 hrs 18 mins (64.98%)
 
-✍️ 95,309 lines written by AI, 253 lines written by hand (99.74% AI-written)
+✍️ 73,887 lines written by AI, 254 lines written by hand (99.66% AI-written)
 
-🔤 63,252,887 Input Tokens, 8,651,912 Output Tokens
+🔤 59,502,023 Input Tokens, 8,022,018 Output Tokens
 
-💵 $1663.51 Estimated AI Cost This Week
+💵 $1565.69 Estimated AI Cost This Week
 
-🧠 277 AI Sessions, 823 AI Prompts
+🧠 264 AI Sessions, 787 AI Prompts
 
-GPT                      101,332 lines       █████████████████████████   99.92 % 
-Codex-Vscode             81 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+GPT                      78,193 lines        █████████████████████████   99.90 % 
+Codex-Vscode             81 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Antigravity-Desktop      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.74% of written lines came from AI
-📚 Verbose Prompter — average 1,789 characters per prompt
+🤖 AI-Driven — 99.66% of written lines came from AI
+📚 Verbose Prompter — average 1,644 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.27% of changed lines were hand-edited
+🚀 High AI Trust — 0.36% of changed lines were hand-edited
 ```
 
 
