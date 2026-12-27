@@ -103,54 +103,53 @@ Sunday                   1435 commits        █████████░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    15 hrs 31 mins      ███████░░░░░░░░░░░░░░░░░░   27.02 % 
-Python                   9 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.36 % 
-Markdown                 7 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
-Vue                      6 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
-Swift                    4 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
+Other                    16 hrs 26 mins      ██████░░░░░░░░░░░░░░░░░░░   25.04 % 
+Python                   14 hrs 36 mins      ██████░░░░░░░░░░░░░░░░░░░   22.24 % 
+Markdown                 7 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+Swift                    6 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
+Vue                      4 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
 
 🔥 Editors: 
-Codex Vscode             19 hrs 25 mins      ████████░░░░░░░░░░░░░░░░░   33.81 % 
-Chrome                   17 hrs 28 mins      ████████░░░░░░░░░░░░░░░░░   30.43 % 
-WeCom                    8 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
-Codex Exec               4 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
-PyCharm                  3 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+Codex Vscode             25 hrs 44 mins      ██████████░░░░░░░░░░░░░░░   39.19 % 
+Chrome                   16 hrs 14 mins      ██████░░░░░░░░░░░░░░░░░░░   24.73 % 
+WeCom                    8 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
+Antigravity Desktop      6 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
+Codex Exec               3 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
 
 🐱‍💻 Projects: 
-multica                  13 hrs 26 mins      ██████░░░░░░░░░░░░░░░░░░░   23.38 % 
-tokens                   12 hrs 53 mins      ██████░░░░░░░░░░░░░░░░░░░   22.44 % 
-cw-publish               7 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
-magpie-releases          5 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
-ccfingerprint            3 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
+multica                  21 hrs 26 mins      ████████░░░░░░░░░░░░░░░░░   32.66 % 
+tokens                   12 hrs 53 mins      █████░░░░░░░░░░░░░░░░░░░░   19.63 % 
+cw-publish               7 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+Maa_bbb                  7 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
+magpie-releases          5 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
 
 💻 Operating System: 
-Mac                      57 hrs 27 mins      █████████████████████████   100.00 % 
+Mac                      65 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 36 hrs 5 mins (62.83%)
+⏱ AI Coding Time: 46 hrs 7 mins (70.22%)
 
-✍️ 31,220 lines written by AI, 30 lines written by hand (99.9% AI-written)
+✍️ 72,394 lines written by AI, 29 lines written by hand (99.96% AI-written)
 
-🔤 37,325,095 Input Tokens, 4,394,978 Output Tokens
+🔤 56,982,099 Input Tokens, 6,888,042 Output Tokens
 
-💵 $850.51 Estimated AI Cost This Week
+💵 $1314.00 Estimated AI Cost This Week
 
-🧠 266 AI Sessions, 604 AI Prompts
+🧠 382 AI Sessions, 851 AI Prompts
 
-GPT                      35,300 lines        █████████████████████████   100.00 % 
-Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      77,921 lines        █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Antigravity-Desktop      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.9% of written lines came from AI
-📚 Verbose Prompter — average 1,820 characters per prompt
+🤖 AI-Driven — 99.96% of written lines came from AI
+📚 Verbose Prompter — average 1,874 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.19% of changed lines were hand-edited
+🚀 High AI Trust — 0.09% of changed lines were hand-edited
 ```
 
 
