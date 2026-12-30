@@ -103,52 +103,52 @@ Sunday                   1435 commits        █████████░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 15 hrs 12 mins      █████░░░░░░░░░░░░░░░░░░░░   21.86 % 
-Python                   13 hrs 28 mins      █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
-Other                    12 hrs 41 mins      █████░░░░░░░░░░░░░░░░░░░░   18.25 % 
-Swift                    6 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
-JavaScript               5 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 % 
+Markdown                 18 hrs 8 mins       ███████░░░░░░░░░░░░░░░░░░   26.20 % 
+Python                   12 hrs 58 mins      █████░░░░░░░░░░░░░░░░░░░░   18.74 % 
+Other                    9 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.20 % 
+Swift                    6 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
+JavaScript               5 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 % 
 
 🔥 Editors: 
-Codex Vscode             34 hrs 25 mins      ████████████░░░░░░░░░░░░░   49.45 % 
-Chrome                   15 hrs 18 mins      █████░░░░░░░░░░░░░░░░░░░░   21.99 % 
-WeCom                    6 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
-Antigravity Desktop      6 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.35 % 
-PyCharm                  2 hrs 53 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+Codex Vscode             35 hrs 30 mins      █████████████░░░░░░░░░░░░   51.28 % 
+Chrome                   15 hrs 58 mins      ██████░░░░░░░░░░░░░░░░░░░   23.07 % 
+Antigravity Desktop      6 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+WeCom                    4 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
+PyCharm                  2 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
 
 🐱‍💻 Projects: 
-multica                  21 hrs 28 mins      ████████░░░░░░░░░░░░░░░░░   30.86 % 
-cw-publish               8 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.86 % 
-linkcloud-space          8 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-Maa_bbb                  7 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
-multica-notes            6 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+multica                  21 hrs 28 mins      ████████░░░░░░░░░░░░░░░░░   31.02 % 
+linkcloud-space          8 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
+magpie-releases          8 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
+Maa_bbb                  7 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+cw-publish               6 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
 
 💻 Operating System: 
-Mac                      69 hrs 36 mins      █████████████████████████   100.00 % 
+Mac                      69 hrs 14 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 50 hrs 27 mins (72.49%)
+⏱ AI Coding Time: 51 hrs 40 mins (74.62%)
 
-✍️ 86,061 lines written by AI, 54 lines written by hand (99.94% AI-written)
+✍️ 88,715 lines written by AI, 32 lines written by hand (99.96% AI-written)
 
-🔤 105,934,709 Input Tokens, 11,082,212 Output Tokens
+🔤 109,893,239 Input Tokens, 11,444,526 Output Tokens
 
-💵 $2200.76 Estimated AI Cost This Week
+💵 $2273.63 Estimated AI Cost This Week
 
-🧠 732 AI Sessions, 1355 AI Prompts
+🧠 755 AI Sessions, 1413 AI Prompts
 
-GPT                      90,255 lines        █████████████████████████   100.00 % 
+GPT                      93,362 lines        █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.94% of written lines came from AI
-📚 Verbose Prompter — average 2,346 characters per prompt
+🤖 AI-Driven — 99.96% of written lines came from AI
+📚 Verbose Prompter — average 2,332 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.1% of changed lines were hand-edited
+🚀 High AI Trust — 0.07% of changed lines were hand-edited
 ```
 
 
