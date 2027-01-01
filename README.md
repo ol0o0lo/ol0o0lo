@@ -103,52 +103,52 @@ Sunday                   1519 commits        █████████░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 17 hrs 48 mins      ██████░░░░░░░░░░░░░░░░░░░   25.02 % 
-Python                   13 hrs 51 mins      █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
-Other                    9 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
-Swift                    6 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.13 % 
-JavaScript               6 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
+Python                   15 hrs 48 mins      █████░░░░░░░░░░░░░░░░░░░░   21.39 % 
+Markdown                 15 hrs 37 mins      █████░░░░░░░░░░░░░░░░░░░░   21.14 % 
+Other                    7 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
+TypeScript               6 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
+Swift                    6 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
 
 🔥 Editors: 
-Codex Vscode             38 hrs 33 mins      ██████████████░░░░░░░░░░░   54.18 % 
-Chrome                   16 hrs 8 mins       ██████░░░░░░░░░░░░░░░░░░░   22.68 % 
-Antigravity Desktop      6 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
-WeCom                    5 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
-PyCharm                  2 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Codex Vscode             45 hrs 30 mins      ███████████████░░░░░░░░░░   61.60 % 
+Chrome                   14 hrs 2 mins       █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
+Antigravity Desktop      5 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+WeCom                    4 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+PyCharm                  2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
 
 🐱‍💻 Projects: 
-multica                  21 hrs 28 mins      ████████░░░░░░░░░░░░░░░░░   30.18 % 
-magpie-releases          10 hrs 28 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
-linkcloud-space          8 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
-Maa_bbb                  7 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
-cw-publish               7 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
+multica                  18 hrs 9 mins       ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
+orbit-ring               11 hrs 8 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.09 % 
+linkcloud-space          9 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
+magpie-releases          8 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
+Maa_bbb                  7 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
 
 💻 Operating System: 
-Mac                      71 hrs 10 mins      █████████████████████████   100.00 % 
+Mac                      73 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 53 hrs 24 mins (75.03%)
+⏱ AI Coding Time: 59 hrs 5 mins (79.99%)
 
-✍️ 89,492 lines written by AI, 36 lines written by hand (99.96% AI-written)
+✍️ 162,081 lines written by AI, 36 lines written by hand (99.98% AI-written)
 
-🔤 112,363,608 Input Tokens, 11,844,707 Output Tokens
+🔤 153,359,317 Input Tokens, 16,575,670 Output Tokens
 
-💵 $2335.43 Estimated AI Cost This Week
+💵 $3461.11 Estimated AI Cost This Week
 
-🧠 757 AI Sessions, 1486 AI Prompts
+🧠 949 AI Sessions, 1874 AI Prompts
 
-GPT                      94,495 lines        █████████████████████████   100.00 % 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      177,509 lines       █████████████████████████   100.00 % 
+Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.96% of written lines came from AI
-📚 Verbose Prompter — average 2,287 characters per prompt
+🤖 AI-Driven — 99.98% of written lines came from AI
+📚 Verbose Prompter — average 2,762 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.04% of changed lines were hand-edited
+🚀 High AI Trust — 0.02% of changed lines were hand-edited
 ```
 
 
